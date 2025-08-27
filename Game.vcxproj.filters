@@ -1,0 +1,398 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="ファイル\System">
+      <UniqueIdentifier>{673cd626-0e1d-4a30-8b86-2c60e0f8dcff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Input">
+      <UniqueIdentifier>{22f619f1-b956-4a66-9b1c-032f04522ff5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Value">
+      <UniqueIdentifier>{e8f71205-e16a-4799-83f6-7a06c9ee4572}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Time">
+      <UniqueIdentifier>{98b4d55a-52e5-4f86-874f-0896906ef3d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Define">
+      <UniqueIdentifier>{0a940f60-f19e-4b17-8ec8-6232f68c2577}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\HitCheck">
+      <UniqueIdentifier>{8b3d9448-b9f1-452a-818a-d08b0758f5b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Main">
+      <UniqueIdentifier>{863d8684-0f45-492f-ae1d-ed83ed536fd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\Resource">
+      <UniqueIdentifier>{1c30d7a5-ea67-4dbd-82b7-f7bee9f895ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\2Home">
+      <UniqueIdentifier>{38097eee-5979-459e-b991-74dd11fa7ece}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\1Tittle">
+      <UniqueIdentifier>{88284fd4-4518-4dab-b610-54475274c016}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\System\!Screen">
+      <UniqueIdentifier>{0f7153d0-0ba1-495f-8ad3-2ab9ad93abf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\1Tittle\!Title">
+      <UniqueIdentifier>{d5a61a5b-573f-4154-bb43-56d6700c9fa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\2Home\!Home">
+      <UniqueIdentifier>{1cc7960e-bce0-494f-94d4-52490223c994}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game">
+      <UniqueIdentifier>{f2c5d1b4-baf4-4e11-b379-f73f49b16d4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character">
+      <UniqueIdentifier>{ff7b08f2-f93a-4440-bfd0-9b28976cfd1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill">
+      <UniqueIdentifier>{0fbff114-916a-4522-9508-e3c882fb2c9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\BattleSystem">
+      <UniqueIdentifier>{eefb136b-c36a-456f-8ddc-e9c2b9a43b71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Effect">
+      <UniqueIdentifier>{f340b1d0-69cc-428e-8106-95b33e5951c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Effect\MouseLine">
+      <UniqueIdentifier>{e8826b23-0db1-4559-b5ab-c535d0826875}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Effect\ShapeEffect">
+      <UniqueIdentifier>{623925fe-d270-4902-9c1a-50998bc75192}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Effect\Manager">
+      <UniqueIdentifier>{1fb34ca6-610f-44e0-8297-a044f006272f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem">
+      <UniqueIdentifier>{3aa58f9d-90a4-4224-a027-3ec9931b01e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\CharaUtil">
+      <UniqueIdentifier>{453b041e-0b74-4a13-94c1-148e7b546229}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\GameSpeed">
+      <UniqueIdentifier>{81217331-49a7-4cb9-8897-b373abf56ee1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\UI">
+      <UniqueIdentifier>{4faa4952-839b-4136-91bc-fbc5d7e317b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\MapManager">
+      <UniqueIdentifier>{5d64ed44-1d1f-4322-8c02-9aa47aec638e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\!Game">
+      <UniqueIdentifier>{cd045a3d-5b05-4b0a-a6b0-a1beabaa1180}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\3StageSelect">
+      <UniqueIdentifier>{2c0018f8-61aa-4da1-920c-e69c6f0bbdc1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\3StageSelect\!StageSelect">
+      <UniqueIdentifier>{e656d8ec-d24d-483e-9fd5-29ddfd6e67b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\HP">
+      <UniqueIdentifier>{d7d20007-0ac6-496d-8fb3-e15bf302bf03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\!SkillBase">
+      <UniqueIdentifier>{795b19ba-7e06-4c26-ad59-f8425c552420}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\5Result">
+      <UniqueIdentifier>{ef04b054-b2e5-4ffb-8e0e-c9e00e27f591}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\5Result\!Result">
+      <UniqueIdentifier>{c93a40fc-4280-471f-89b8-e01cef791b26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill">
+      <UniqueIdentifier>{377bf776-9ca7-47ea-981f-1b6dbc0cda09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\!Base">
+      <UniqueIdentifier>{17510f0e-eab6-4b44-82c4-41f2cc1b877f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\EXSkillCooldownManager">
+      <UniqueIdentifier>{5d084aca-2fbe-4934-8c16-0b8e76409f02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\UI\CharaState">
+      <UniqueIdentifier>{d782431b-2fd0-40a1-b6e9-6f7fe1b41853}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\GameSystem\UI\SkillBox">
+      <UniqueIdentifier>{0d9214b4-c606-4960-b0fb-cc27362282e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills">
+      <UniqueIdentifier>{5360027c-d8f9-4a19-88dd-ed23e3695281}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills\BombSkill">
+      <UniqueIdentifier>{8c488ce9-febf-4c0b-b6f0-13ad83da3759}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills\HealSkill">
+      <UniqueIdentifier>{73415900-fa3a-4dd2-a64c-d336f692d406}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills\BuffAtkSpeedSkill">
+      <UniqueIdentifier>{8c9cd16d-b73b-4dcf-9b8c-a26901ac8d66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills\Shield">
+      <UniqueIdentifier>{5d0951a3-519a-4dd4-9400-ecf863d061c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\SkillFactory">
+      <UniqueIdentifier>{8c5d3f3e-bed7-4f19-ab18-6986ffd0bf85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\!Base\CharaBody">
+      <UniqueIdentifier>{e824785a-cd52-41ff-b166-1e79f386153f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\!Base\CharaInterface">
+      <UniqueIdentifier>{10aac0e0-266a-4afb-ba3b-cca78e5938f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\!Base\CharaState">
+      <UniqueIdentifier>{e1f1244a-23c8-401c-a30d-e34a200b4728}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\!Base\CharaRender">
+      <UniqueIdentifier>{9c30ddcd-8f04-43fa-a6ac-271a14b714c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Effect\FloatingNumberEffect">
+      <UniqueIdentifier>{44653712-8780-46dc-889c-93ee87e51571}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\PassiveFactory">
+      <UniqueIdentifier>{7437b09f-1916-432e-9181-675aaff38597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\Skill\Skills\AllHealSkill">
+      <UniqueIdentifier>{0f2f1b01-adbe-44fb-b64b-acad8e0f4a56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\!Passive">
+      <UniqueIdentifier>{fec38fd4-99f7-4f34-b4bf-44bf96164a60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\1 CharaManager">
+      <UniqueIdentifier>{e2e664b6-f610-4a48-b556-480f9bd67384}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\2 Player">
+      <UniqueIdentifier>{631da6d7-33a8-4ca9-99d8-25dc5fd49cc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\2 Player\Factory">
+      <UniqueIdentifier>{30319805-882a-46cf-bbbd-4d0706ef1c90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\3 Enemy">
+      <UniqueIdentifier>{1742a3fb-3a3e-4374-9571-5d5d4471ce59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\3 Enemy\Factory">
+      <UniqueIdentifier>{7ba60013-2e16-4fba-a766-82dcbcae2719}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\PassiveCooldownManager">
+      <UniqueIdentifier>{97b16244-b02d-4020-9a12-2bd211a5c5e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\Passives">
+      <UniqueIdentifier>{c3282f57-8c3a-4337-910c-d37d0cea2123}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\Passives\PassiveHeal">
+      <UniqueIdentifier>{24ebe827-365e-4bee-b3c2-46c2bff63b3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\Passives\PassiveCritRateUP">
+      <UniqueIdentifier>{97ee48c3-4b37-4273-8b48-990992579ae9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\Passives\PassiveShield">
+      <UniqueIdentifier>{48875039-a90e-495d-8034-cac49535170b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ファイル\4Game\Character\PassiveSkill\Passives\PassiveBerserker">
+      <UniqueIdentifier>{06b44a00-0c14-47bd-81e1-a90326f4c719}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Program\HitCheck.cpp">
+      <Filter>ファイル\System\HitCheck</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Input.cpp">
+      <Filter>ファイル\System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Game.cpp">
+      <Filter>ファイル\4Game\!Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\ShapeEffect.cpp">
+      <Filter>ファイル\4Game\Effect\ShapeEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Main.cpp">
+      <Filter>ファイル\System\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\enemy.cpp">
+      <Filter>ファイル\4Game\Character\3 Enemy\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\player.cpp">
+      <Filter>ファイル\4Game\Character\2 Player\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\GameSpeedManager.cpp">
+      <Filter>ファイル\4Game\GameSystem\GameSpeed</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\ScreenManager.cpp">
+      <Filter>ファイル\System\!Screen</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Tittle.cpp">
+      <Filter>ファイル\1Tittle\!Title</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Home.cpp">
+      <Filter>ファイル\2Home\!Home</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\StageSelect.cpp">
+      <Filter>ファイル\3StageSelect\!StageSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="Program\Result.cpp">
+      <Filter>ファイル\5Result\!Result</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Program\player.h">
+      <Filter>ファイル\4Game\Character\2 Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\type.h">
+      <Filter>ファイル\System\Value</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\pos.h">
+      <Filter>ファイル\System\Value</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\vec2.h">
+      <Filter>ファイル\System\Value</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Input.h">
+      <Filter>ファイル\System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\define.h">
+      <Filter>ファイル\System\Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\deltatime.h">
+      <Filter>ファイル\System\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\enemy.h">
+      <Filter>ファイル\4Game\Character\3 Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\battlesystem.h">
+      <Filter>ファイル\4Game\Character\BattleSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\HitCheck.h">
+      <Filter>ファイル\System\HitCheck</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\m_line.h">
+      <Filter>ファイル\4Game\Effect\MouseLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\ShapeEffect.h">
+      <Filter>ファイル\4Game\Effect\ShapeEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\EffectManager.h">
+      <Filter>ファイル\4Game\Effect\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\CharaUtil.h">
+      <Filter>ファイル\4Game\GameSystem\CharaUtil</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\ResourceManager.h">
+      <Filter>ファイル\System\Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\enemyfactory.h">
+      <Filter>ファイル\4Game\Character\3 Enemy\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\playerfactory.h">
+      <Filter>ファイル\4Game\Character\2 Player\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\GameSpeedManager.h">
+      <Filter>ファイル\4Game\GameSystem\GameSpeed</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\MapManager.h">
+      <Filter>ファイル\4Game\GameSystem\MapManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\CharacterManager.h">
+      <Filter>ファイル\4Game\Character\1 CharaManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Main.h">
+      <Filter>ファイル\System\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Game.h">
+      <Filter>ファイル\4Game\!Game</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\ScreenManager.h">
+      <Filter>ファイル\System\!Screen</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\ScreenBase.h">
+      <Filter>ファイル\System\!Screen</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Tittle.h">
+      <Filter>ファイル\1Tittle\!Title</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Home.h">
+      <Filter>ファイル\2Home\!Home</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\StageSelect.h">
+      <Filter>ファイル\3StageSelect\!StageSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\hp.h">
+      <Filter>ファイル\4Game\Character\HP</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\BombSkill.h">
+      <Filter>ファイル\4Game\Character\Skill\Skills\BombSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\HealSkill.h">
+      <Filter>ファイル\4Game\Character\Skill\Skills\HealSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\BuffAtkSpeedSkill.h">
+      <Filter>ファイル\4Game\Character\Skill\Skills\BuffAtkSpeedSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Skill.h">
+      <Filter>ファイル\4Game\Character\Skill\!SkillBase</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Result.h">
+      <Filter>ファイル\5Result\!Result</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\EXSkillCooldownManager.h">
+      <Filter>ファイル\4Game\Character\Skill\EXSkillCooldownManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\UICharaState.h">
+      <Filter>ファイル\4Game\GameSystem\UI\CharaState</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\UISkillBox.h">
+      <Filter>ファイル\4Game\GameSystem\UI\SkillBox</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\ShieldSkill.h">
+      <Filter>ファイル\4Game\Character\Skill\Skills\Shield</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\SkillFactory.h">
+      <Filter>ファイル\4Game\Character\Skill\SkillFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\body.h">
+      <Filter>ファイル\4Game\Character\!Base\CharaBody</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\CharaInterface.h">
+      <Filter>ファイル\4Game\Character\!Base\CharaInterface</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\CharaState.h">
+      <Filter>ファイル\4Game\Character\!Base\CharaState</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\CharaRenderer.h">
+      <Filter>ファイル\4Game\Character\!Base\CharaRender</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\FloatingNumberEffect.h">
+      <Filter>ファイル\4Game\Effect\FloatingNumberEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\Passive.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\!Passive</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveCooldownManager.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\PassiveCooldownManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveFactory.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\PassiveFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveHeal.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\Passives\PassiveHeal</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\AllHealSkill.h">
+      <Filter>ファイル\4Game\Character\Skill\Skills\AllHealSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveCirtRateUP.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\Passives\PassiveCritRateUP</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveShield.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\Passives\PassiveShield</Filter>
+    </ClInclude>
+    <ClInclude Include="Program\PassiveBerserker.h">
+      <Filter>ファイル\4Game\Character\PassiveSkill\Passives\PassiveBerserker</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
